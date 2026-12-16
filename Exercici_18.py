@@ -1,12 +1,9 @@
-def es_vocal(c):
-    """Retorna True si el caràcter és una vocal, False en cas contrari."""
-    vocals = "aeiouàáèéíïòóúüAEIOUÀÁÈÉÍÏÒÓÚÜ"
-    return c in vocals
+def vocal(a):
+    if a in 'aeiouAEIOUàèíòúéó':
+        return True
+    else:
+        return False
 
-
-print(es_vocal("a"))    
-print(es_vocal("E"))    
-print(es_vocal("ò"))    
-print(es_vocal("b"))    
-print(es_vocal("7"))    
-print(es_vocal("Z"))
+#Programa principal
+a = input("")
+print(vocal(a))
