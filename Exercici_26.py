@@ -1,12 +1,18 @@
-def gran_llista(llista):
-    """Retorna el número més gran de la llista."""
-    major = llista[0]
-    for x in llista:
-        if x > major:
-            major = x
-    return major
-
-
-print(gran_llista([3, 4, 2, 3, 10]))   
-print(gran_llista([-5, -2, -9]))       
-print(gran_llista([7]))
+def llegir_llista():
+# Prec: -
+# Post: Retorna una llista d'enters fins intro
+l=list()
+e="a"
+while e!="":
+    e = input("")
+if e!="":
+    l.append(int(e))
+return l
+def gran_llista(l):
+#Prec: Donada una llista
+#Post: Retorna l'element més gran de la llista
+l.sort()
+return l[-1:]
+#Programa principal
+l = llegir_llista()
+print("{}".format(gran_llista(l)))
