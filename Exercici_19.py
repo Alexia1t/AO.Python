@@ -1,22 +1,32 @@
-def sumar_llista(llista):
-    """Suma tots els valors de la llista."""
-    total = 0
-    for x in llista:
-        total += x
-    return total
+def llegir_llista():  
+# Prec: -
+# Post: Retorna una llista d'enters fins introduir
+l=list()
+e="a"
+while e!="":
+    e = input("")
+if e!="":
+    l.append(int(e))
+return l
+def sumar_llista(l):
+#Prec: Li passem una llista d'enters
+#Post: Retorna la suma dels elements de la llista
+ suma=0
+for e in l:
+   suma = suma +e
+return suma
+def multiplicar_llista(l):
+#Prec: Li passem una llista d'enters
+#Post: Retorna la multiplicació dels elements de la llista
+ mult=1
+for e in l:
+   mult = mult*e
+return mult
 
+#Programa principal
 
-def multiplicar_llista(llista):
-    """Multiplica tots els valors de la llista."""
-    producte = 1
-    for x in llista:
-        producte *= x
-    return producte
+le = llegir_llista()
+sum= sumar_llista(le)
+mul=multiplicar_llista(le)
+print("La suma de la llista {} és {} i la multiplicació és {}".format(le, sum, mul))
 
-
-print(sumar_llista([1, 2, 3, 4]))          
-print(sumar_llista([5, -2, 7]))            
-print(sumar_llista([]))                    
-print(multiplicar_llista([1, 2, 3, 4]))    
-print(multiplicar_llista([2, 5, 10]))      
-print(multiplicar_llista([]))
