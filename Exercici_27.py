@@ -1,11 +1,21 @@
-def paraula_mes_llarga(paraules):
-    """Retorna la paraula amb més caràcters."""
-    llarga = paraules[0]
-    for p in paraules:
-        if len(p) > len(llarga):
-            llarga = p
-    return llarga
-
-
-print(paraula_mes_llarga(["Hola", "Ramis", "IES", "Paraula"]))  
-print(paraula_mes_llarga(["a", "bb", "ccc"]))
+def llegir_llista():
+# Prec: -
+# Post: Retorna una llista d'enters fins intro
+l=list()
+e="a"
+while e!="":
+    e = input("")
+if e!="":
+    l.append(e)
+return l
+def paraula_mes_llarga(l):
+#Prec: Donada una llista
+#Post: Retorna la paraula més llarga
+llarga = ""
+for e in l:
+if len(e)>len(llarga):
+    llarga = e
+    return = e
+#Programa principal
+l = llegir_llista()
+print("{}".format(paraula_mes_llarga(l)))
